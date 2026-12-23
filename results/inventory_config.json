@@ -1,0 +1,29 @@
+{
+  "sku_solver_status": "optimal",
+  "costs": {
+    "holding": 0.04,
+    "shortage": 3.0,
+    "order": 8.0,
+    "lead_time": 2,
+    "review": 7,
+    "service_target": 0.95
+  },
+  "chosen_on_validation": {
+    "method": "seasonal_naive",
+    "z": 2.0,
+    "demand": 17182,
+    "fulfilled": 16491,
+    "lost_units": 691,
+    "fill_rate": 0.9597834943545571,
+    "stockout_sku_days": 4,
+    "avg_ending_stock": 1159.3214285714287,
+    "orders": 28,
+    "units_ordered": 16757,
+    "holding_cost": 11685.96,
+    "shortage_cost": 2073.0,
+    "ordering_cost": 224.0,
+    "total_cost": 13982.96
+  },
+  "validation_target_met": true,
+  "simulation": "Observed purchases replayed as demand proxy; hypothetical order, holding and shortage costs"
+}

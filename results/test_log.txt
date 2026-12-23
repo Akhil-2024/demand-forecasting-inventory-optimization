@@ -1,0 +1,13 @@
+test_causal_lags (test_project.TestForecast.test_causal_lags) ... ok
+test_naive_repeats_week (test_project.TestForecast.test_naive_repeats_week) ... ok
+test_training_target_not_in_features (test_project.TestForecast.test_training_target_not_in_features) ... ok
+test_wape (test_project.TestForecast.test_wape) ... ok
+test_conservation (test_project.TestInventory.test_conservation) ... ok
+test_forecast_window (test_project.TestInventory.test_forecast_window) ... ok
+test_milp_small_grid (test_project.TestInventory.test_milp_small_grid) ... ok
+test_panel_integrity (test_project.TestInventory.test_panel_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.472s
+
+OK

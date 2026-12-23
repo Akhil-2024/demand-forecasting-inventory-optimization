@@ -1,0 +1,5 @@
+Initial dashboard loaded: PASS
+SKU filter: PASS
+Validation filter: PASS
+Editable optimization scenario: PASS
+Scenario controls applied: PASS

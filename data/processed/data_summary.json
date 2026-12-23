@@ -1,0 +1,37 @@
+{
+  "source": "UCI Online Retail, Chen (2015), DOI: 10.24432/C5BW33, CC BY 4.0",
+  "source_archive_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+  "raw_rows": 541909,
+  "eligible_uk_purchase_lines": 465536,
+  "selected_purchase_lines": 9714,
+  "skus": [
+    "85123A",
+    "85099B",
+    "22423",
+    "20725",
+    "84879",
+    "22383"
+  ],
+  "products": {
+    "20725": "LUNCH BAG RED RETROSPOT",
+    "22383": "LUNCH BAG SUKI DESIGN ",
+    "22423": "REGENCY CAKESTAND 3 TIER",
+    "84879": "ASSORTED COLOUR BIRD ORNAMENT",
+    "85099B": "JUMBO BAG RED RETROSPOT",
+    "85123A": "WHITE HANGING HEART T-LIGHT HOLDER"
+  },
+  "panel_rows": 2214,
+  "start": "2010-12-01",
+  "train_end": "2011-09-11",
+  "validation_start": "2011-09-12",
+  "test_start": "2011-10-24",
+  "test_end": "2011-12-04",
+  "split_rows": {
+    "train": 1710,
+    "validation": 252,
+    "test": 252
+  },
+  "selection": "Top invoice-line frequency on training data only; regular merchandise, first-day sale, >=120 active training days",
+  "sales_proxy": "Zero recorded purchases on a date become zero observed sales; latent demand and stock availability are unknown.",
+  "raw_data_excluded": "No customer or invoice IDs are stored in derived daily panel."
+}
